@@ -1,0 +1,28 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AThrowHelpers_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003Fd37356fea9ed307068a31dc8ca3e5c5723187a9f164d0d76fc81bbf46f5_003FThrowHelpers_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=051652b9_002Dffef_002D4e19_002Db464_002D4ca8c71088dd/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="MergeArrays" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::BCB522B5-0E97-430C-8D43-4781D0362F03::net9.0::TestProject1.MyArraysTest.MergeArrays&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=52018dad_002D4582_002D4fdd_002D8a46_002D939768a20b07/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="RemoveEvenTest #4" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::BCB522B5-0E97-430C-8D43-4781D0362F03::net9.0::TestProject1.MyArraysTest.RemoveEvenTest&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=7ec41bb2_002Da8ab_002D4502_002D95dd_002D93e0ef58e558/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="RemoveEvenTest" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::BCB522B5-0E97-430C-8D43-4781D0362F03::net9.0::TestProject1.MyArraysTest.RemoveEvenTest&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c74b264c_002Da66b_002D44d6_002Db2ad_002D1de4ecda0a00/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="RemoveEvenTest #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::BCB522B5-0E97-430C-8D43-4781D0362F03::net9.0::TestProject1.MyArraysTest.RemoveEvenTest&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=ec2c2c58_002D4a24_002D4cbf_002D88ce_002Df0628ef48706/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="RemoveEvenTest #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::BCB522B5-0E97-430C-8D43-4781D0362F03::net9.0::TestProject1.MyArraysTest.RemoveEvenTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::BCB522B5-0E97-430C-8D43-4781D0362F03::net9.0::TestProject1.MyArraysTest.MergeArrays&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

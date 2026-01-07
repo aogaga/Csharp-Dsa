@@ -1,0 +1,14 @@
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/bin/Debug/net9.0/ExceptionDemo
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/bin/Debug/net9.0/ExceptionDemo.deps.json
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/bin/Debug/net9.0/ExceptionDemo.runtimeconfig.json
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/bin/Debug/net9.0/ExceptionDemo.dll
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/bin/Debug/net9.0/ExceptionDemo.pdb
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.AssemblyInfoInputs.cache
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.AssemblyInfo.cs
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.csproj.CoreCompileInputs.cache
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.dll
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/refint/ExceptionDemo.dll
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.pdb
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ExceptionDemo.genruntimeconfig.cache
+/Users/aogaga/RiderProjects/CodingInterview/ExceptionDemo/obj/Debug/net9.0/ref/ExceptionDemo.dll

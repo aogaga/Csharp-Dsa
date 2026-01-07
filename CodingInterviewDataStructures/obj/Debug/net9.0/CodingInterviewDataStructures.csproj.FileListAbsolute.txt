@@ -1,0 +1,14 @@
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/bin/Debug/net9.0/CodingInterviewDataStructures
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/bin/Debug/net9.0/CodingInterviewDataStructures.deps.json
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/bin/Debug/net9.0/CodingInterviewDataStructures.runtimeconfig.json
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/bin/Debug/net9.0/CodingInterviewDataStructures.dll
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/bin/Debug/net9.0/CodingInterviewDataStructures.pdb
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.AssemblyInfoInputs.cache
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.AssemblyInfo.cs
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.csproj.CoreCompileInputs.cache
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.dll
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/refint/CodingInterviewDataStructures.dll
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.pdb
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/CodingInterviewDataStructures.genruntimeconfig.cache
+/Users/aogaga/RiderProjects/CodingInterview/CodingInterviewDataStructures/obj/Debug/net9.0/ref/CodingInterviewDataStructures.dll
